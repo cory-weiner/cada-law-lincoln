@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .section-heading {
+    @apply font-heading text-2xl md:text-3xl text-indigo-800 font-bold;
+  }
+  .section-subheading {
+    @apply font-body text-gray-500 mt-2 max-w-2xl;
+  }
+  .btn-primary {
+    @apply inline-block font-body font-semibold text-sm bg-amber-400 text-indigo-900 px-7 py-3 hover:bg-amber-500 transition-colors;
+  }
+  .btn-outline {
+    @apply inline-block font-body font-semibold text-sm border-2 border-amber-400 text-amber-400 px-7 py-3 hover:bg-amber-400 hover:text-indigo-900 transition-colors;
+  }
+}
